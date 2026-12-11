@@ -1,0 +1,1 @@
+ZnVuIG1haW4oKTogaW50IHsKICAgIHJldHVybiA0MjsKfQo=
